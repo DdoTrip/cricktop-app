@@ -12,9 +12,15 @@
 
 _Capturas con datos inventados._
 
+**La web**
+
+<p align="center">
+  <a href="https://cricktop.com"><img src="capturas/web.jpg" width="560" alt="Web de CrickTop"></a>
+</p>
+
 ## Mi papel
 
-Desarrollé la app, entre noviembre de 2025 y julio de 2026.
+Me encargué de todo el proyecto, entre noviembre de 2025 y julio de 2026: la app móvil, el servidor en Supabase y [la web](https://cricktop.com), que presenta la app y reúne la ayuda, la privacidad y el borrado de cuentas.
 
 ## Qué puede hacer una persona
 
@@ -50,6 +56,6 @@ Desarrollé la app, entre noviembre de 2025 y julio de 2026.
 
 ## Sobre este repositorio
 
-Es una muestra de mi trabajo para mi portafolio. El código pertenece a la empresa y se publica con su permiso, solo para consulta: no se puede copiar ni reutilizar. He quitado las claves, los datos reales y los recursos de marca, así que el proyecto se puede leer, pero no ejecutar tal cual. Tampoco se incluye el código del servidor.
+Es una muestra de mi trabajo para mi portafolio. El código pertenece a la empresa y se publica con su permiso, solo para consulta: no se puede copiar ni reutilizar. He quitado las claves, los datos reales y los recursos de marca, así que el proyecto se puede leer, pero no ejecutar tal cual. Tampoco se incluye el código del servidor ni el de la web.
 
 **Contacto:** [DdoTrip en GitHub](https://github.com/DdoTrip)
