@@ -2,6 +2,8 @@
 
 **Una red social de vídeo para aficionados al críquet.** Vídeos cortos, comentarios, perfiles y mensajes en una app para iPhone y Android.
 
+**Publicada en [App Store](https://apps.apple.com/es/app/cricktop/id6774305487) y [Google Play](https://play.google.com/store/apps/details?id=com.ddotrip.cricktop).**
+
 <p align="center">
   <img src="capturas/feed.jpg" width="160" alt="Feed de vídeos">
   <img src="capturas/comentarios.jpg" width="160" alt="Comentarios">
@@ -58,4 +60,4 @@ Me encargué de todo el proyecto, entre noviembre de 2025 y julio de 2026: la ap
 
 Es una muestra de mi trabajo para mi portafolio. El código pertenece a la empresa y se publica con su permiso, solo para consulta: no se puede copiar ni reutilizar. He quitado las claves, los datos reales y los recursos de marca, así que el proyecto se puede leer, pero no ejecutar tal cual. Tampoco se incluye el código del servidor ni el de la web.
 
-**Contacto:** [DdoTrip en GitHub](https://github.com/DdoTrip)
+**Contacto:** Sergio Carlos, en [LinkedIn](https://www.linkedin.com/in/sergio-carlos-dev)
